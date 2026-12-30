@@ -1,15 +1,11 @@
 # Edgee Contributor Guidelines
 
-Welcome! This project is created by the team at [Edgee](https://www.edgee.ai). 
-We're glad you're interested in contributing! We welcome contributions from people of all backgrounds 
-who are interested in making great software with us.
+We build [Reflex Models](https://www.edgee.ai/research) that supervise AI agents.
+We welcome contributions to the [Edgee CLI](https://github.com/edgee-ai/edgee),
+our SDKs and our other open source projects. Follow the contribution guide in the
+repository you are working on when it provides one.
 
-At Edgee, we aspire to empower everyone to create interactive experiences. To do this, 
-we're exploring and pushing the boundaries of new technologies, and sharing our learnings with the open source community.
-
-If you have ideas for collaboration, email us at opensource@edgee.ai or join our [Discord](https://www.edgee.ai/discord)!
-
-We're also hiring full-time engineers to work with us everywhere! Check out our current job postings [here](https://github.com/edgee-ai/careers/issues).
+For questions about contributing, email opensource@edgee.ai or join [Discord](https://www.edgee.ai/discord).
 
 ## Issues
 
@@ -54,20 +50,8 @@ You can comment on the issue to let others know you're interested in working on 
 
 ### Development Workflow
 
-#### Setup and run Edgee
-
-```bash
-cargo run
-```
-
-#### Test
-
-```bash
-cargo test
-```
-
-This command will be triggered to each PR as a requirement for merging it.
-
+For the CLI, follow the [build and test instructions](https://github.com/edgee-ai/edgee/blob/main/CONTRIBUTING.md).
+For SDKs and other repositories, use the setup and test commands in that project’s README.
 
 ## Licensing
 
